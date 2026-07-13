@@ -1,7 +1,7 @@
 (function () {
   "use strict";
 
-  var NAV_BREAKPOINT = 1200;
+  var NAV_BREAKPOINT = 1500;
 
   var body = document.body;
   var toggle = document.getElementById("nav-toggle");
