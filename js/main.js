@@ -14,7 +14,7 @@
   }
 
   function isDesktop() {
-    return window.matchMedia("(min-width: " + (NAV_BREAKPOINT + 0.02) + "px)").matches;
+    return !window.matchMedia("(max-width: " + NAV_BREAKPOINT + "px)").matches;
   }
 
   function setOpen(open) {
